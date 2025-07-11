@@ -1,5 +1,5 @@
 <?php
-
+// Класс для новостей News
 declare(strict_types=1);
 
 namespace App\Classes;
@@ -19,7 +19,7 @@ class News {
         public string $url,
         public ?string $image
     ) {
-        echo "Конструктор для класса News";
+        // Конструктор для класса News
     }
 
 }
