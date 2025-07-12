@@ -19,7 +19,7 @@ class News {
         public string $url,
         public ?string $image
     ) {
-        // Конструктор для класса News
+        //Конструктор для класса News"
     }
 
 }
